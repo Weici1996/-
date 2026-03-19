@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>点菜系统</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>点菜系统</h1>
+        
+        <!-- 日期选择区域 -->
+        <div class="date-section">
+            <h2>选择日期</h2>
+            <input type="date" id="date-input" value="">
+            <button id="save-menu-btn">保存今日菜单</button>
+        </div>
+        
+        <!-- 菜谱添加区域 -->
+        <div class="add-recipe">
+            <h2>添加菜谱</h2>
+            <input type="text" id="recipe-input" placeholder="输入菜谱名称">
+            <button id="add-btn">添加</button>
+        </div>
+        
+        <!-- 菜谱列表 -->
+        <div class="recipe-list">
+            <h2>菜谱库</h2>
+            <div class="search-section">
+                <input type="text" id="search-input" placeholder="搜索菜谱">
+                <button id="search-btn">搜索</button>
+            </div>
+            <p>点击按钮将菜品添加到中午或晚上菜单</p>
+            <ul id="recipe-ul"></ul>
+        </div>
+        
+        <!-- 每日菜单 -->
+        <div class="daily-menu">
+            <h2>今日菜单</h2>
+            <div class="meal-section">
+                <h3>中午</h3>
+                <ul id="lunch-ul"></ul>
+                <button class="random-btn" data-meal="lunch">随机选择</button>
+            </div>
+            <div class="meal-section">
+                <h3>晚上</h3>
+                <ul id="dinner-ul"></ul>
+                <button class="random-btn" data-meal="dinner">随机选择</button>
+            </div>
+        </div>
+        
+        <!-- 历史记录 -->
+        <div class="history-section">
+            <h2>历史记录</h2>
+            <div id="history-list"></div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
